@@ -1,0 +1,66 @@
+{
+  "quality": "final",
+  "meta": {
+    "title": "THE LAST EMBER",
+    "subtitle": "A Short Chronicle of Fire and Hope",
+    "kicker": "A WAN 2.1 TEXT-TO-VIDEO FILM",
+    "footer": "GENERATED ENTIRELY ON KAGGLE  \u00b7  1:04",
+    "end_title": "THE END",
+    "end_line": "What the dark takes, the fire remembers.",
+    "card_seed": 7,
+    "seed": 11
+  },
+  "video": {
+    "width": 832,
+    "height": 480,
+    "num_frames": 49,
+    "steps": 4,
+    "guidance": 1.0,
+    "native_fps": 16,
+    "fps": 24,
+    "out_width": 1280,
+    "out_height": 720
+  },
+  "timeline": {
+    "title_s": 5.0,
+    "chapter_card_s": 2.5,
+    "end_s": 7.0,
+    "xfade_frames": 10,
+    "slow": 2.03,
+    "keep_total": true
+  },
+  "style": {
+    "suffix": "cinematic film still, epic fantasy, warm amber firelight against cold blue dusk, volumetric light, drifting embers, shallow depth of field, detailed practical textures, 35mm anamorphic lens, rich contrast, realistic, no text, no watermark, no captions"
+  },
+  "grade": {
+    "eq": "eq=contrast=1.03:saturation=1.05",
+    "unsharp": "unsharp=5:5:0.30:5:5:0.0",
+    "vignette": "vignette=PI/7"
+  },
+  "score": {"enabled": true, "seed": 11, "workers": 4},
+  "output": {"dir": "/kaggle/working", "name": "the_last_ember.mp4"},
+  "chapters": [
+    {
+      "title": "THE COLD HEARTH",
+      "tagline": "When the last fire died, the dark came down the mountain.",
+      "music": {"style": "village", "root": 38, "mode": "minor", "level": 0.34, "bpm": 74},
+      "shots": [
+        {"id": "E1_01", "prio": "E", "prompt": "wide establishing shot of a small stone village frozen at twilight on a mountain slope, its hearth fires reduced to cold grey ash, thin smoke barely rising, a lone cloaked warrior with braided hair and a weathered dark cloak walking up the empty road toward the village gate"},
+        {"id": "E1_02", "prio": "E", "prompt": "medium shot of the lone cloaked warrior kneeling beside a dead stone hearth, cupping the last faint orange ember in scarred hands, warm glow on the face, falling snow and drifting embers, villagers watching silently in the background"},
+        {"id": "E1_03", "prio": "E", "prompt": "close-up of a weathered hand opening to reveal one tiny glowing ember cradled in a small iron lantern, reflections of firelight in the warrior's determined eyes, cold blue twilight behind"},
+        {"id": "E1_04", "prio": "E", "prompt": "low angle tracking shot of the cloaked warrior carrying the glowing lantern out of the village toward a high dark mountain path, villagers holding small candles lining the road, embers swirling in the wind"}
+      ]
+    },
+    {
+      "title": "THE KINDLING",
+      "tagline": "One spark is enough to wake the dawn.",
+      "music": {"style": "gathering", "root": 43, "mode": "minor", "level": 0.62, "bpm": 100},
+      "shots": [
+        {"id": "E2_01", "prio": "E", "prompt": "wide shot of the cloaked warrior climbing a steep snowy ridge at night toward an ancient towering stone beacon, a single small warm lantern glowing in hand, vast cold starfield and distant dark mountains"},
+        {"id": "E2_02", "prio": "E", "prompt": "dramatic medium shot of the warrior reaching the great ruined beacon tower, lifting the small lantern to pour the last ember into the vast black brazier of stacked timber, wind whipping the cloak"},
+        {"id": "E2_03", "prio": "E", "prompt": "low angle shot of a towering mountain beacon fire roaring to life, huge golden flames and sparks bursting into the night sky, the lone cloaked warrior silhouetted small before the blaze, snow melting around the stone"},
+        {"id": "E2_04", "prio": "E", "prompt": "sweeping aerial wide shot at dawn of the burning beacon on the mountain peak answering fires lighting up across distant valleys and villages, golden sunrise breaking over the horizon, the warrior standing on the tower watching the light spread"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "start_utc": "2026-12-31 12:37:40 UTC",
+  "install_s": 53.2,
+  "plan_ok": true,
+  "build_s": 93.5,
+  "encode_s": 373.9,
+  "save_s": 49.1,
+  "gen_counts": {
+    "raw_ok": 94,
+    "raw_fail": 0,
+    "proc_ok": 94,
+    "proc_err": 0,
+    "total": 94,
+    "ngpu": 2
+  },
+  "gen_wall_s": 3465.5,
+  "assemble_rc": 0,
+  "assemble_s": 400.1,
+  "total_s": 4290.3,
+  "files": [
+    [
+      "README.md",
+      0.0
+    ],
+    [
+      "__notebook__.ipynb",
+      0.1
+    ],
+    [
+      "contact_sheet.jpg",
+      0.2
+    ],
+    [
+      "poster.png",
+      1.3
+    ],
+    [
+      "run2_assemble_summary.json",
+      0.0
+    ],
+    [
+      "wan2.1-t2v-1.3b-distill-fp16",
+      16490.1
+    ],
+    [
+      "warrior_war_10min.mp4",
+      324.1
+    ]
+  ],
+  "final_present": true,
+  "score": {
+    "duration": 600.0,
+    "peak_before": 3.611,
+    "rms_after": 0.1543,
+    "path": "/tmp/work/score.wav"
+  },
+  "final_duration_s": 600.0,
+  "final_frames": 14400
+}

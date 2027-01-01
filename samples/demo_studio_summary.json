@@ -1,0 +1,35 @@
+{
+  "generated_at": "2027-01-01 05:22:45 UTC",
+  "total_notebook_s": 798.1,
+  "model_dir": "/kaggle/input/notebooks/OWNER/saved-model-kernel/wan2.1-t2v-1.3b-distill-fp16",
+  "demo": {
+    "title": "THE LAST EMBER",
+    "total_s": 741.5,
+    "generate": {
+      "gen_s": 536.6,
+      "raw_ok": 8,
+      "proc_ok": 8,
+      "total": 8,
+      "missing_raw": [],
+      "missing_proc": []
+    },
+    "assemble": {
+      "rc": 0,
+      "assemble_s": 40.0,
+      "log": "/tmp/work/demo/logs/assemble.log"
+    },
+    "output": "/kaggle/working/the_last_ember.mp4"
+  },
+  "problems": [],
+  "files": [
+    "README.md",
+    "WAN_FILM_STUDIO.md",
+    "__notebook__.ipynb",
+    "assemble_summary.json",
+    "contact_sheet.jpg",
+    "logs",
+    "poster.png",
+    "the_last_ember.mp4",
+    "wan_film_studio.zip"
+  ]
+}

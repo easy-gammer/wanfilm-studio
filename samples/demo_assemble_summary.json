@@ -1,0 +1,54 @@
+{
+  "generated_at": "2027-01-01 05:22:44 UTC",
+  "title": "THE LAST EMBER",
+  "final": "/kaggle/working/the_last_ember.mp4",
+  "size_mb": 23.8,
+  "duration_s": 64.17,
+  "frames": 1540,
+  "audio": true,
+  "video_info_tail": "\n    minor_version   : 512\n    compatible_brands: isomiso2avc1mp41\n    encoder         : Lavf63.1.102\n  Duration: 00:01:04.17, start: 0.000000, bitrate: 2968 kb/s\n  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1280x720, 2768 kb/s, 24 fps, 24 tbr, 24k tbn (default)\n    Metadata:\n      handler_name    : VideoHandler\n      encoder         : Lavc63.1.102 libx264\n  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 194 kb/s (default)\n    Metadata:\n      handler_name    : SoundHandler\nAt least one output file must be specified\n",
+  "clips_ready": 8,
+  "clips_planned": 8,
+  "clips_missing": [],
+  "chapters": [
+    {
+      "ch": 0,
+      "number": "CHAPTER I",
+      "name": "THE COLD HEARTH",
+      "card_f0": 120,
+      "f0": 120,
+      "f1": 746,
+      "clips": 4,
+      "clips_planned": 4
+    },
+    {
+      "ch": 1,
+      "number": "CHAPTER II",
+      "name": "THE KINDLING",
+      "card_f0": 746,
+      "f0": 746,
+      "f1": 1372,
+      "clips": 4,
+      "clips_planned": 4
+    }
+  ],
+  "title_s": [
+    0.0,
+    5.0
+  ],
+  "end_s": [
+    57.166666666666664,
+    64.16666666666667
+  ],
+  "end_card_frames": 168,
+  "raw_gen_s_sum": 541.1,
+  "raw_gen_s_max": 75.3,
+  "proc_s_sum": 345.3,
+  "score": {
+    "duration": 64.16666666666667,
+    "peak_before": 1.555,
+    "rms_after": 0.2518,
+    "path": "/tmp/work/demo/score.wav"
+  },
+  "assemble_s": 38.9
+}

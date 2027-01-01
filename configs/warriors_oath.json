@@ -1,0 +1,707 @@
+{
+ "quality": "final",
+ "meta": {
+  "title": "THE WARRIOR'S OATH",
+  "subtitle": "A Chronicle of Fire, Blood and Dawn",
+  "kicker": "A WAN 2.1 TEXT-TO-VIDEO FILM",
+  "footer": "GENERATED ENTIRELY ON KAGGLE  ·  10:00",
+  "end_title": "THE END",
+  "end_line": "Every oath is paid in fire.",
+  "end_footer1": "WAN 2.1 T2V 1.3B DISTILL  ·  FOUR-STEP FLOW MATCHING",
+  "end_footer2": "TEXT-TO-VIDEO  ·  GENERATED ON KAGGLE  ·  2026",
+  "card_seed": 7,
+  "seed": 11
+ },
+ "video": {
+  "width": 832,
+  "height": 480,
+  "num_frames": 49,
+  "steps": 4,
+  "guidance": 1.0,
+  "native_fps": 16,
+  "fps": 24,
+  "out_width": 1280,
+  "out_height": 720
+ },
+ "timeline": {
+  "title_s": 7.0,
+  "chapter_card_s": 3.25,
+  "end_s": 10.0,
+  "xfade_frames": 10,
+  "slow": 2.03,
+  "keep_total": true
+ },
+ "style": {
+  "suffix": ""
+ },
+ "grade": {
+  "eq": "eq=contrast=1.03:saturation=1.05",
+  "unsharp": "unsharp=5:5:0.30:5:5:0.0",
+  "vignette": "vignette=PI/7"
+ },
+ "score": {
+  "enabled": true,
+  "seed": 11,
+  "workers": 4
+ },
+ "output": {
+  "dir": "/kaggle/working",
+  "name": "warrior_war_10min.mp4"
+ },
+ "chapters": [
+  {
+   "number": "PROLOGUE",
+   "title": "PROLOGUE",
+   "tagline": "Where the fire once slept.",
+   "music": {
+    "style": "prologue",
+    "root": 38,
+    "mode": "minor",
+    "level": 0.22,
+    "bpm": 64
+   },
+   "shots": [
+    {
+     "id": "P_01",
+     "prio": "E",
+     "prompt": "Misty highland valley at dawn, an ancient stone watchtower standing on a ridge above a winding river, golden light breaking through thick fog, distant mountains, birds circling, slow aerial push-in, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm"
+    },
+    {
+     "id": "P_02",
+     "prio": "X",
+     "prompt": "Slow aerial view drifting over a peaceful highland village of timber and stone houses with thatched roofs, woodsmoke rising from chimneys, terraced fields, pine forest and snow-capped mountains beyond, sunrise light, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm",
+     "frames": 148
+    }
+   ]
+  },
+  {
+   "number": "CHAPTER I",
+   "title": "THE EMBER VILLAGE",
+   "tagline": "Before the fire, there was home.",
+   "music": {
+    "style": "village",
+    "root": 38,
+    "mode": "minor",
+    "level": 0.36,
+    "bpm": 74
+   },
+   "shots": [
+    {
+     "id": "I_01",
+     "prio": "E",
+     "prompt": "a battle-hardened ancient warrior with long black hair tied back, a short dark beard, crimson war paint across his eyes, wearing ornate bronze and leather armor and a dark red cloak walking through a lively village market street at golden hour, villagers greeting him warmly, children running beside him, baskets of grain and bread, warm sunlight, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm"
+    },
+    {
+     "id": "I_02",
+     "prio": "E",
+     "prompt": "a battle-hardened ancient warrior with long black hair tied back, a short dark beard, crimson war paint across his eyes, wearing ornate bronze and leather armor and a dark red cloak hammering a glowing sword blade on an anvil inside a dark stone forge, sparks flying, firelight dancing on his face, close-up, glowing orange metal, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm"
+    },
+    {
+     "id": "I_03",
+     "prio": "E",
+     "prompt": "a battle-hardened ancient warrior with long black hair tied back, a short dark beard, crimson war paint across his eyes, wearing ornate bronze and leather armor and a dark red cloak standing with a young woman with braided auburn hair wearing a rough wool tunic and a green shawl on a wooden bridge over a sparkling mountain stream, both smiling gently, golden hour, village and fields behind them, warm romantic light, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm"
+    },
+    {
+     "id": "I_04",
+     "prio": "X",
+     "prompt": "an old one-eyed war chief with a grey braided beard, fur mantle and iron shoulder plates sitting by a stone hearth carving a small wooden wolf with a knife, village children listening to his story, warm firelight, cozy interior, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm",
+     "frames": 148
+    },
+    {
+     "id": "I_05",
+     "prio": "X",
+     "prompt": "Villagers harvesting golden wheat in terraced highland fields at sunset, sickles in hand, wind moving through the grain, dramatic clouds and mountains behind, timeless rural scene, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm",
+     "frames": 148
+    },
+    {
+     "id": "I_06",
+     "prio": "X",
+     "prompt": "a battle-hardened ancient warrior with long black hair tied back, a short dark beard, crimson war paint across his eyes, wearing ornate bronze and leather armor and a dark red cloak training with a wooden sword at dusk in a village courtyard, villagers watching and smiling, warm lantern light, dust rising with each strike, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm",
+     "frames": 148
+    },
+    {
+     "id": "I_07",
+     "prio": "E",
+     "prompt": "Close-up of a blacksmith quenching a glowing sword blade in a stone trough, hissing steam rising, sparks, forge interior, orange light on water, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm"
+    },
+    {
+     "id": "I_08",
+     "prio": "X",
+     "prompt": "a battle-hardened ancient warrior with long black hair tied back, a short dark beard, crimson war paint across his eyes, wearing ornate bronze and leather armor and a dark red cloak standing on a grassy hill at sunset overlooking the village of timber houses, smoke rising from hearths, his dark red cloak moving in the wind, hand resting on his sword hilt, peaceful, wide, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm",
+     "frames": 148
+    },
+    {
+     "id": "I_09",
+     "prio": "E",
+     "prompt": "Village festival at night, bonfires blazing, villagers dancing in a ring, hanging lanterns, a battle-hardened ancient warrior with long black hair tied back, a short dark beard, crimson war paint across his eyes, wearing ornate bronze and leather armor and a dark red cloak and a young woman with braided auburn hair wearing a rough wool tunic and a green shawl watching together, warm firelight, joyful atmosphere, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm"
+    }
+   ]
+  },
+  {
+   "number": "CHAPTER II",
+   "title": "THE COMING STORM",
+   "tagline": "When the sky turned black.",
+   "music": {
+    "style": "tension",
+    "root": 34,
+    "mode": "minor",
+    "level": 0.46,
+    "bpm": 84
+   },
+   "shots": [
+    {
+     "id": "II_01",
+     "prio": "E",
+     "prompt": "Dark storm clouds rolling over mountain peaks toward a peaceful valley village, lightning flickering inside the clouds, ominous twilight, wide cinematic landscape, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm"
+    },
+    {
+     "id": "II_02",
+     "prio": "E",
+     "prompt": "Black-armored raiders on war horses emerging from a misty pine forest at dusk, tattered black banners, burning torches, cold blue light, menacing slow advance, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm"
+    },
+    {
+     "id": "II_03",
+     "prio": "X",
+     "prompt": "A breathless village scout running down a muddy hill path at dusk toward a timber village, waving his arms in alarm, stormy sky behind him, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm",
+     "frames": 148
+    },
+    {
+     "id": "II_04",
+     "prio": "E",
+     "prompt": "Villagers barricading the wooden village gate with carts, barrels and timber beams at night, torches flickering, frightened faces, frantic energy, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm"
+    },
+    {
+     "id": "II_05",
+     "prio": "E",
+     "prompt": "Raiders on horseback setting fire to a thatched village house at night, flames climbing into the dark sky, sparks and embers swirling, black silhouettes, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm"
+    },
+    {
+     "id": "II_06",
+     "prio": "E",
+     "prompt": "a battle-hardened ancient warrior with long black hair tied back, a short dark beard, crimson war paint across his eyes, wearing ornate bronze and leather armor and a dark red cloak fighting a black-armored raider in a burning village street at night, blades clashing, embers swirling, orange firelight against blue night, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm"
+    },
+    {
+     "id": "II_07",
+     "prio": "E",
+     "prompt": "a young woman with braided auburn hair wearing a rough wool tunic and a green shawl pulling a frightened child through a smoke-filled alley between burning houses at night, fear in her eyes, orange fire glow, drifting sparks, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm"
+    },
+    {
+     "id": "II_08",
+     "prio": "X",
+     "prompt": "an old one-eyed war chief with a grey braided beard, fur mantle and iron shoulder plates swinging a heavy axe at the village gate, defending against black-armored raiders at night, fire and smoke behind him, fierce, dynamic, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm",
+     "frames": 148
+    },
+    {
+     "id": "II_09",
+     "prio": "E",
+     "prompt": "Burning village at night seen from a hillside: flames and tall smoke columns, raiders riding away, a battle-hardened ancient warrior with long black hair tied back, a short dark beard, crimson war paint across his eyes, wearing ornate bronze and leather armor and a dark red cloak kneeling among ruins in the foreground, despair, ash falling, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm"
+    },
+    {
+     "id": "II_10",
+     "prio": "X",
+     "prompt": "A riderless horse galloping through a burning village street at night, flames and embers, sparks swirling, dramatic silhouette, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm",
+     "frames": 147
+    }
+   ]
+  },
+  {
+   "number": "CHAPTER III",
+   "title": "THE OATH",
+   "tagline": "A promise written in ash.",
+   "music": {
+    "style": "oath",
+    "root": 38,
+    "mode": "minor",
+    "level": 0.5,
+    "bpm": 72
+   },
+   "shots": [
+    {
+     "id": "III_01",
+     "prio": "E",
+     "prompt": "a battle-hardened ancient warrior with long black hair tied back, a short dark beard, crimson war paint across his eyes, wearing ornate bronze and leather armor and a dark red cloak walking slowly through the smoldering ruins of the village at grey dawn, charred beams, ash falling like snow, broken carts, smoke drifting, emptiness, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm"
+    },
+    {
+     "id": "III_02",
+     "prio": "E",
+     "prompt": "a battle-hardened ancient warrior with long black hair tied back, a short dark beard, crimson war paint across his eyes, wearing ornate bronze and leather armor and a dark red cloak kneeling before a fresh grave mound marked by a simple wooden sword and a green shawl, head bowed, misty dawn, trampled earth, grief, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm"
+    },
+    {
+     "id": "III_03",
+     "prio": "E",
+     "prompt": "Extreme close-up of a battle-hardened ancient warrior with long black hair tied back, a short dark beard, crimson war paint across his eyes, wearing ornate bronze and leather armor and a dark red cloak's face covered in soot and ash, tears cutting through crimson war paint, eyes opening with fierce resolve, sunrise rim light, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm"
+    },
+    {
+     "id": "III_04",
+     "prio": "X",
+     "prompt": "a battle-hardened ancient warrior with long black hair tied back, a short dark beard, crimson war paint across his eyes, wearing ornate bronze and leather armor and a dark red cloak gently closing the eyes of a fallen grey-bearded elder warrior wrapped in a fur mantle, dawn light on the ruins, sorrowful, respectful, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm",
+     "frames": 148
+    },
+    {
+     "id": "III_05",
+     "prio": "E",
+     "prompt": "a battle-hardened ancient warrior with long black hair tied back, a short dark beard, crimson war paint across his eyes, wearing ornate bronze and leather armor and a dark red cloak standing on a cliff edge at sunrise, raising his broadsword high with both hands toward the sky, cloak whipping in the wind, vast mountains and valley behind, epic wide shot, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm"
+    },
+    {
+     "id": "III_06",
+     "prio": "X",
+     "prompt": "a battle-hardened ancient warrior with long black hair tied back, a short dark beard, crimson war paint across his eyes, wearing ornate bronze and leather armor and a dark red cloak driving his sword into the earth before a row of village graves, kneeling in the wind, grey dawn, ash in the air, solemn oath, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm",
+     "frames": 148
+    },
+    {
+     "id": "III_07",
+     "prio": "E",
+     "prompt": "a battle-hardened ancient warrior with long black hair tied back, a short dark beard, crimson war paint across his eyes, wearing ornate bronze and leather armor and a dark red cloak walking away from the smoking ruins toward the mountains, seen from behind, dark red cloak and sword, sunrise breaking on the horizon ahead, determined stride, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm"
+    }
+   ]
+  },
+  {
+   "number": "CHAPTER IV",
+   "title": "THE GATHERING",
+   "tagline": "The banners rise.",
+   "music": {
+    "style": "gathering",
+    "root": 43,
+    "mode": "minor",
+    "level": 0.58,
+    "bpm": 100
+   },
+   "shots": [
+    {
+     "id": "IV_01",
+     "prio": "E",
+     "prompt": "a battle-hardened ancient warrior with long black hair tied back, a short dark beard, crimson war paint across his eyes, wearing ornate bronze and leather armor and a dark red cloak entering a rugged mountain war camp of hide tents, red banners and cookfires at dusk, battle-hardened warriors turning to look at him, firelight, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm"
+    },
+    {
+     "id": "IV_02",
+     "prio": "E",
+     "prompt": "A scarred bearded chieftain with a fur cloak and two axes embracing a battle-hardened ancient warrior with long black hair tied back, a short dark beard, crimson war paint across his eyes, wearing ornate bronze and leather armor and a dark red cloak before a great war tent at dusk, campfires behind them, warm firelight, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm"
+    },
+    {
+     "id": "IV_03",
+     "prio": "E",
+     "prompt": "Warriors sharpening swords and lacing leather armor around a campfire at night, sparks rising, orange light on weathered faces, tension before battle, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm"
+    },
+    {
+     "id": "IV_04",
+     "prio": "E",
+     "prompt": "A war council around a rough wooden table inside a great tent: chieftains leaning over a map with daggers, candlelight, a battle-hardened ancient warrior with long black hair tied back, a short dark beard, crimson war paint across his eyes, wearing ornate bronze and leather armor and a dark red cloak standing resolute, shadows, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm"
+    },
+    {
+     "id": "IV_05",
+     "prio": "E",
+     "prompt": "a battle-hardened ancient warrior with long black hair tied back, a short dark beard, crimson war paint across his eyes, wearing ornate bronze and leather armor and a dark red cloak addressing a crowd of assembled warriors at night, raising his sword high, torches blazing, warriors listening, firelight on determined faces, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm"
+    },
+    {
+     "id": "IV_06",
+     "prio": "E",
+     "prompt": "Hundreds of warriors raising spears and swords in salute, a forest of blades against the misty dawn sky, red banners flying, cheering, epic low angle, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm"
+    },
+    {
+     "id": "IV_07",
+     "prio": "X",
+     "prompt": "A bearded warrior blowing a long curved war horn on a rocky outcrop at dusk, breath misting, campfires and banners below, dramatic sky, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm",
+     "frames": 148
+    },
+    {
+     "id": "IV_08",
+     "prio": "X",
+     "prompt": "Craftsmen painting a red ember emblem onto round wooden shields in a sunlit camp, brushes and pigment pots, shields stacked nearby, steady rhythmic work, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm",
+     "frames": 148
+    },
+    {
+     "id": "IV_09",
+     "prio": "X",
+     "prompt": "a battle-hardened ancient warrior with long black hair tied back, a short dark beard, crimson war paint across his eyes, wearing ornate bronze and leather armor and a dark red cloak standing to have a new dark steel shoulder plate strapped on by a smith, forge firelight, close-up, quiet determination, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm",
+     "frames": 148
+    }
+   ]
+  },
+  {
+   "number": "CHAPTER V",
+   "title": "THE MARCH",
+   "tagline": "Ten thousand footsteps. One purpose.",
+   "music": {
+    "style": "march",
+    "root": 34,
+    "mode": "minor",
+    "level": 0.66,
+    "bpm": 108
+   },
+   "shots": [
+    {
+     "id": "V_01",
+     "prio": "E",
+     "prompt": "A great army marching along a mountain road at dawn, a long column of spears and red banners stretching into the distance, mist filling the valleys, wide epic shot, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm"
+    },
+    {
+     "id": "V_02",
+     "prio": "E",
+     "prompt": "a battle-hardened ancient warrior with long black hair tied back, a short dark beard, crimson war paint across his eyes, wearing ornate bronze and leather armor and a dark red cloak riding at the head of the marching army on a dark horse, cloak flowing behind, red banners and soldiers following, dramatic mountain road, golden morning light, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm"
+    },
+    {
+     "id": "V_03",
+     "prio": "X",
+     "prompt": "Close-up of leather boots and horse hooves marching through shallow river water and mud, ripples and reflections, rhythmic steps, morning light, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm",
+     "frames": 148
+    },
+    {
+     "id": "V_04",
+     "prio": "E",
+     "prompt": "The army crossing a massive stone bridge over a deep misty gorge at sunrise, banners and spears, fog swirling below, epic wide angle, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm"
+    },
+    {
+     "id": "V_05",
+     "prio": "X",
+     "prompt": "Soldiers lighting torches along the marching column at dusk, flames flickering one by one, tired faces, purple and orange sky, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm",
+     "frames": 148
+    },
+    {
+     "id": "V_06",
+     "prio": "E",
+     "prompt": "The army winding through a dense ancient pine forest, columns of light piercing the canopy, banners and spears, slow cinematic push-in, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm"
+    },
+    {
+     "id": "V_07",
+     "prio": "X",
+     "prompt": "A lone scout on a rocky ridge at sunset signaling down to the marching army below, arm raised, red banner fluttering, vast landscape, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm",
+     "frames": 148
+    },
+    {
+     "id": "V_08",
+     "prio": "E",
+     "prompt": "A vast army camp at night on a hillside, hundreds of campfires glowing under a starry sky, silhouettes of soldiers and banners, epic wide shot, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm"
+    },
+    {
+     "id": "V_09",
+     "prio": "E",
+     "prompt": "A dark fortress with towering black stone walls and towers on a cliff above a plain, storm clouds gathering behind it, seen across a river from a distant hillside, foreboding, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm"
+    },
+    {
+     "id": "V_10",
+     "prio": "X",
+     "prompt": "Red war banners fluttering in strong wind against a dramatic sunset sky, close-up, fabric rippling, epic atmosphere, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm",
+     "frames": 147
+    }
+   ]
+  },
+  {
+   "number": "CHAPTER VI",
+   "title": "FIRST BLOOD",
+   "tagline": "The first blood soaks the earth.",
+   "music": {
+    "style": "battle",
+    "root": 36,
+    "mode": "minor",
+    "level": 0.8,
+    "bpm": 116
+   },
+   "shots": [
+    {
+     "id": "VI_01",
+     "prio": "E",
+     "prompt": "Forest ambush: black-armored raiders bursting from ferns and bushes with axes and spears, arrows flying, startled soldiers, dawn mist between tall trees, dynamic, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm"
+    },
+    {
+     "id": "VI_02",
+     "prio": "E",
+     "prompt": "a battle-hardened ancient warrior with long black hair tied back, a short dark beard, crimson war paint across his eyes, wearing ornate bronze and leather armor and a dark red cloak deflecting a flying arrow with his broadsword in a forest clearing, sparks, startling motion, morning light shafts through smoke, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm"
+    },
+    {
+     "id": "VI_03",
+     "prio": "E",
+     "prompt": "Two shield walls colliding in a forest clearing, spears and painted shields crashing together, warriors shouting, leaves and dust flying, low angle, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm"
+    },
+    {
+     "id": "VI_04",
+     "prio": "E",
+     "prompt": "a battle-hardened ancient warrior with long black hair tied back, a short dark beard, crimson war paint across his eyes, wearing ornate bronze and leather armor and a dark red cloak fighting in a chaotic forest melee, heavy sword swing cutting down a black-armored raider, leaves and dirt flying, fierce expression, dynamic motion, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm"
+    },
+    {
+     "id": "VI_05",
+     "prio": "X",
+     "prompt": "Extreme close-up of two swords clashing, bright sparks and steel, gloved hands, blurred battle behind, dramatic light, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm",
+     "frames": 148
+    },
+    {
+     "id": "VI_06",
+     "prio": "X",
+     "prompt": "A wounded soldier being pulled to his feet by a comrade in the middle of a forest skirmish, arrows stuck in shields around them, smoke and sunbeams, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm",
+     "frames": 148
+    },
+    {
+     "id": "VI_07",
+     "prio": "E",
+     "prompt": "a battle-hardened ancient warrior with long black hair tied back, a short dark beard, crimson war paint across his eyes, wearing ornate bronze and leather armor and a dark red cloak dragging a wounded soldier behind a mossy rock while arrows thud into the ground beside them, forest battle behind, urgent, dust and mist, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm"
+    },
+    {
+     "id": "VI_08",
+     "prio": "E",
+     "prompt": "Aftermath of a forest skirmish: weary warriors standing among fallen black-armored raiders, raising swords in tired triumph, shafts of light in drifting mist, a battle-hardened ancient warrior with long black hair tied back, a short dark beard, crimson war paint across his eyes, wearing ornate bronze and leather armor and a dark red cloak among them, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm"
+    },
+    {
+     "id": "VI_09",
+     "prio": "X",
+     "prompt": "Soldiers burning a captured black enemy banner over a campfire at dusk, sparks rising, weary faces lit by flame, red banners of the army behind, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm",
+     "frames": 148
+    }
+   ]
+  },
+  {
+   "number": "CHAPTER VII",
+   "title": "THE SIEGE",
+   "tagline": "Stone cannot stand forever.",
+   "music": {
+    "style": "battle_heavy",
+    "root": 38,
+    "mode": "minor",
+    "level": 0.92,
+    "bpm": 124
+   },
+   "shots": [
+    {
+     "id": "VII_01",
+     "prio": "E",
+     "prompt": "Massive wide shot of the black stone fortress on its cliff above a burning plain, towers and dark banners, stormy dusk light, smoke drifting across the walls, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm"
+    },
+    {
+     "id": "VII_02",
+     "prio": "E",
+     "prompt": "The hero's army arrayed in formation before the fortress at dawn, rows of spears, shields and red banners, the black walls looming in the distance, epic wide, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm"
+    },
+    {
+     "id": "VII_03",
+     "prio": "E",
+     "prompt": "Wooden trebuchets releasing flaming projectiles at dusk, crew hauling ropes, fire glow on their faces, smoke trailing across the sky, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm"
+    },
+    {
+     "id": "VII_04",
+     "prio": "E",
+     "prompt": "Flaming boulders smashing into a black stone fortress wall at night, explosion of sparks, stone debris and fire, dramatic slow motion, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm"
+    },
+    {
+     "id": "VII_05",
+     "prio": "E",
+     "prompt": "Archers on a ridge loosing a volley of flaming arrows into the twilight sky, glowing arcs of fire against dark clouds, close and wide rhythm, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm"
+    },
+    {
+     "id": "VII_06",
+     "prio": "E",
+     "prompt": "Soldiers carrying a heavy wooden battering ram under a timber roof toward a huge fortress gate, arrows raining down, shields raised overhead, mud and smoke, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm"
+    },
+    {
+     "id": "VII_07",
+     "prio": "E",
+     "prompt": "Siege ladders slamming against black fortress walls, warriors climbing under falling rocks, arrows and burning oil, fire and chaos, low angle, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm"
+    },
+    {
+     "id": "VII_08",
+     "prio": "E",
+     "prompt": "a battle-hardened ancient warrior with long black hair tied back, a short dark beard, crimson war paint across his eyes, wearing ornate bronze and leather armor and a dark red cloak leading a charge across a wooden bridge toward a burning fortress gate, sword raised high, soldiers charging behind him, fire and smoke, epic wide, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm"
+    },
+    {
+     "id": "VII_09",
+     "prio": "X",
+     "prompt": "Black-armored defenders on the fortress wall firing arrows down at attackers, fire braziers behind them, night sky, ruthless faces, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm",
+     "frames": 147
+    },
+    {
+     "id": "VII_10",
+     "prio": "E",
+     "prompt": "The great wooden fortress gate splintering inward in flame and dust, warriors pouring through the breach, glowing embers, chaotic wide shot, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm"
+    },
+    {
+     "id": "VII_11",
+     "prio": "X",
+     "prompt": "A siege tower rolling slowly toward the black fortress walls at dusk, soldiers pushing behind shields, flaming arrows streaking overhead, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm",
+     "frames": 147
+    }
+   ]
+  },
+  {
+   "number": "CHAPTER VIII",
+   "title": "THE DARKEST HOUR",
+   "tagline": "The night the light nearly died.",
+   "music": {
+    "style": "dark",
+    "root": 33,
+    "mode": "minor",
+    "level": 0.55,
+    "bpm": 60
+   },
+   "shots": [
+    {
+     "id": "VIII_01",
+     "prio": "E",
+     "prompt": "Night battle inside the fortress courtyard: rain pouring, fires burning, warriors fighting in mud, lightning flashing, chaotic wide shot, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm"
+    },
+    {
+     "id": "VIII_02",
+     "prio": "E",
+     "prompt": "an old one-eyed war chief with a grey braided beard, fur mantle and iron shoulder plates dueling a huge black-armored brute in the rain inside the fortress courtyard, axe against sword, torchlight and sparks, desperate, mud and fire, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm"
+    },
+    {
+     "id": "VIII_03",
+     "prio": "E",
+     "prompt": "an old one-eyed war chief with a grey braided beard, fur mantle and iron shoulder plates falling to his knees, wounded, reaching out toward a battle-hardened ancient warrior with long black hair tied back, a short dark beard, crimson war paint across his eyes, wearing ornate bronze and leather armor and a dark red cloak in the rain, torchlight and fire behind, tragic slow motion, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm"
+    },
+    {
+     "id": "VIII_04",
+     "prio": "E",
+     "prompt": "a battle-hardened ancient warrior with long black hair tied back, a short dark beard, crimson war paint across his eyes, wearing ornate bronze and leather armor and a dark red cloak cradling the dying an old one-eyed war chief with a grey braided beard, fur mantle and iron shoulder plates in the rain, face contorted with grief and rage, firelight on their faces, tragic close-up, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm"
+    },
+    {
+     "id": "VIII_05",
+     "prio": "E",
+     "prompt": "a battle-hardened ancient warrior with long black hair tied back, a short dark beard, crimson war paint across his eyes, wearing ornate bronze and leather armor and a dark red cloak rising alone with a bloodied sword in the rain, burning courtyard behind him, dark keep towers ahead, lightning splitting the sky, hero shot, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm"
+    },
+    {
+     "id": "VIII_06",
+     "prio": "X",
+     "prompt": "a towering pale warlord with a scarred face, black horned helmet, black iron armor and a heavy curved greatsword standing at the top of the stone stairs of the keep, drawing his greatsword, firelight behind him, rain falling, menacing, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm",
+     "frames": 147
+    },
+    {
+     "id": "VIII_07",
+     "prio": "X",
+     "prompt": "a battle-hardened ancient warrior with long black hair tied back, a short dark beard, crimson war paint across his eyes, wearing ornate bronze and leather armor and a dark red cloak surrounded by black-armored enemies closing in from all sides in a burning courtyard at night, sword ready, rain and embers, defiant, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm",
+     "frames": 147
+    },
+    {
+     "id": "VIII_08",
+     "prio": "E",
+     "prompt": "a battle-hardened ancient warrior with long black hair tied back, a short dark beard, crimson war paint across his eyes, wearing ornate bronze and leather armor and a dark red cloak standing before the towering doors of the dark keep, sword in hand, storm raging, lightning behind the towers, rain streaming down, wide low angle, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm"
+    },
+    {
+     "id": "VIII_09",
+     "prio": "X",
+     "prompt": "Rain pouring onto a fallen red banner in the muddy fortress courtyard at night, firelight reflecting in puddles, slow motion, somber, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm",
+     "frames": 147
+    }
+   ]
+  },
+  {
+   "number": "CHAPTER IX",
+   "title": "THE DUEL",
+   "tagline": "Two blades. One dawn.",
+   "music": {
+    "style": "duel",
+    "root": 38,
+    "mode": "minor",
+    "level": 1.0,
+    "bpm": 132
+   },
+   "shots": [
+    {
+     "id": "IX_01",
+     "prio": "E",
+     "prompt": "a battle-hardened ancient warrior with long black hair tied back, a short dark beard, crimson war paint across his eyes, wearing ornate bronze and leather armor and a dark red cloak entering the great hall of the fortress, burning rafters and torn red banners above, rain falling through a broken roof, sword ready, smoke drifting, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm"
+    },
+    {
+     "id": "IX_02",
+     "prio": "E",
+     "prompt": "a towering pale warlord with a scarred face, black horned helmet, black iron armor and a heavy curved greatsword descending a stone staircase inside the burning great hall, raising his curved greatsword, firelight on black armor, menacing slow steps, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm"
+    },
+    {
+     "id": "IX_03",
+     "prio": "X",
+     "prompt": "Split-second close-up of a battle-hardened ancient warrior with long black hair tied back, a short dark beard, crimson war paint across his eyes, wearing ornate bronze and leather armor and a dark red cloak's fierce eyes and the black horned helmet of the enemy warlord facing each other, fire reflections, tension, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm",
+     "frames": 147
+    },
+    {
+     "id": "IX_04",
+     "prio": "E",
+     "prompt": "a battle-hardened ancient warrior with long black hair tied back, a short dark beard, crimson war paint across his eyes, wearing ornate bronze and leather armor and a dark red cloak and a towering pale warlord with a scarred face, black horned helmet, black iron armor and a heavy curved greatsword clashing swords in the burning great hall, a shower of bright sparks, wide dramatic shot, fire and falling embers, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm"
+    },
+    {
+     "id": "IX_05",
+     "prio": "E",
+     "prompt": "a battle-hardened ancient warrior with long black hair tied back, a short dark beard, crimson war paint across his eyes, wearing ornate bronze and leather armor and a dark red cloak ducking under a heavy swing from a towering pale warlord with a scarred face, black horned helmet, black iron armor and a heavy curved greatsword and counter-attacking, dynamic sword fight in the burning hall, sparks, rain, firelight, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm"
+    },
+    {
+     "id": "IX_06",
+     "prio": "E",
+     "prompt": "a towering pale warlord with a scarred face, black horned helmet, black iron armor and a heavy curved greatsword disarming a battle-hardened ancient warrior with long black hair tied back, a short dark beard, crimson war paint across his eyes, wearing ornate bronze and leather armor and a dark red cloak with a brutal blow, the hero's sword skittering across the stone floor, hero on one knee, desperate moment, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm"
+    },
+    {
+     "id": "IX_07",
+     "prio": "E",
+     "prompt": "a battle-hardened ancient warrior with long black hair tied back, a short dark beard, crimson war paint across his eyes, wearing ornate bronze and leather armor and a dark red cloak grabbing a fallen sword from the stone floor and rising with a roar, fire blazing behind him, rain and embers, defiant close-up, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm"
+    },
+    {
+     "id": "IX_08",
+     "prio": "E",
+     "prompt": "a battle-hardened ancient warrior with long black hair tied back, a short dark beard, crimson war paint across his eyes, wearing ornate bronze and leather armor and a dark red cloak driving his sword into the chest of a towering pale warlord with a scarred face, black horned helmet, black iron armor and a heavy curved greatsword, the warlord collapsing, dramatic wide shot in the burning hall, embers and rain, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm"
+    },
+    {
+     "id": "IX_09",
+     "prio": "X",
+     "prompt": "a battle-hardened ancient warrior with long black hair tied back, a short dark beard, crimson war paint across his eyes, wearing ornate bronze and leather armor and a dark red cloak standing exhausted over the fallen warlord, the great curved sword shattered on the floor, burning great hall behind, rain falling, quiet victory, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm",
+     "frames": 147
+    }
+   ]
+  },
+  {
+   "number": "CHAPTER X",
+   "title": "DAWN",
+   "tagline": "After the fire, the light.",
+   "music": {
+    "style": "dawn",
+    "root": 38,
+    "mode": "major",
+    "level": 0.42,
+    "bpm": 76
+   },
+   "shots": [
+    {
+     "id": "X_01",
+     "prio": "E",
+     "prompt": "Dawn after the battle: pale golden light breaking through smoke above the fortress, rain stopping, exhausted survivors standing among the ruins, quiet awe, wide, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm"
+    },
+    {
+     "id": "X_02",
+     "prio": "E",
+     "prompt": "a battle-hardened ancient warrior with long black hair tied back, a short dark beard, crimson war paint across his eyes, wearing ornate bronze and leather armor and a dark red cloak walking out of the smoking fortress gates carrying a torn black enemy banner, exhausted, sunrise glowing behind him, embers drifting, slow motion, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm"
+    },
+    {
+     "id": "X_03",
+     "prio": "E",
+     "prompt": "The army raising swords and spears in salute to a battle-hardened ancient warrior with long black hair tied back, a short dark beard, crimson war paint across his eyes, wearing ornate bronze and leather armor and a dark red cloak on the plain at sunrise, cheering, red banners, golden light, epic wide shot, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm"
+    },
+    {
+     "id": "X_04",
+     "prio": "E",
+     "prompt": "a battle-hardened ancient warrior with long black hair tied back, a short dark beard, crimson war paint across his eyes, wearing ornate bronze and leather armor and a dark red cloak planting his sword in the earth on a hilltop overlooking the peaceful valley and village, cloak moving gently in the wind, sunrise, serene and triumphant, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm"
+    },
+    {
+     "id": "X_05",
+     "prio": "X",
+     "prompt": "Villagers rebuilding timber houses in warm morning light, fresh wooden frames, smoke from cooking fires, children running, hopeful atmosphere, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm",
+     "frames": 147
+    },
+    {
+     "id": "X_06",
+     "prio": "E",
+     "prompt": "a young woman with braided auburn hair wearing a rough wool tunic and a green shawl running to embrace a battle-hardened ancient warrior with long black hair tied back, a short dark beard, crimson war paint across his eyes, wearing ornate bronze and leather armor and a dark red cloak on the village road at sunrise, emotional reunion, warm golden light, mountains behind, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm"
+    },
+    {
+     "id": "X_07",
+     "prio": "X",
+     "prompt": "a battle-hardened ancient warrior with long black hair tied back, a short dark beard, crimson war paint across his eyes, wearing ornate bronze and leather armor and a dark red cloak seated by the hearth inside a simple village house with villagers, sword leaning against the wall, peaceful firelight, quiet contentment, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm",
+     "frames": 147
+    },
+    {
+     "id": "X_08",
+     "prio": "E",
+     "prompt": "a battle-hardened ancient warrior with long black hair tied back, a short dark beard, crimson war paint across his eyes, wearing ornate bronze and leather armor and a dark red cloak standing with a young woman with braided auburn hair wearing a rough wool tunic and a green shawl and the villagers on a ridge at sunrise, looking out over the peaceful valley, warm light, hopeful ending, wide, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm"
+    },
+    {
+     "id": "X_09",
+     "prio": "X",
+     "prompt": "Final aerial shot rising over the peaceful valley at sunrise, village smoke rising, golden mountains, river glinting, birds in the sky, serene, epic historical war film, cinematic anamorphic widescreen, dramatic volumetric lighting, rich color grading, fine film grain, highly detailed, 35mm",
+     "frames": 147
+    }
+   ]
+  }
+ ]
+}

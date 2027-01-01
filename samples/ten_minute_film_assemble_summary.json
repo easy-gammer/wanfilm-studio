@@ -1,0 +1,131 @@
+{
+  "generated_at": "2026-12-31 13:48:51 UTC",
+  "final": "/kaggle/working/warrior_war_10min.mp4",
+  "size_mb": 324.1,
+  "duration_s": 600.0,
+  "frames": 14400,
+  "audio": true,
+  "video_info_tail": "\n    minor_version   : 512\n    compatible_brands: isomiso2avc1mp41\n    encoder         : Lavf63.1.102\n  Duration: 00:10:00.00, start: 0.000000, bitrate: 4321 kb/s\n  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1280x720, 4118 kb/s, 24 fps, 24 tbr, 24k tbn (default)\n    Metadata:\n      handler_name    : VideoHandler\n      encoder         : Lavc63.1.102 libx264\n  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 197 kb/s (default)\n    Metadata:\n      handler_name    : SoundHandler\nAt least one output file must be specified\n",
+  "clips_ready": 94,
+  "clips_missing": [],
+  "chapters": [
+    {
+      "ch": 0,
+      "name": "PROLOGUE",
+      "card_f0": 168,
+      "f0": 168,
+      "f1": 533,
+      "clips": 2,
+      "clips_planned": 2
+    },
+    {
+      "ch": 1,
+      "name": "THE EMBER VILLAGE",
+      "card_f0": 533,
+      "f0": 533,
+      "f1": 1868,
+      "clips": 9,
+      "clips_planned": 9
+    },
+    {
+      "ch": 2,
+      "name": "THE COMING STORM",
+      "card_f0": 1868,
+      "f0": 1868,
+      "f1": 3342,
+      "clips": 10,
+      "clips_planned": 10
+    },
+    {
+      "ch": 3,
+      "name": "THE OATH",
+      "card_f0": 3342,
+      "f0": 3342,
+      "f1": 4401,
+      "clips": 7,
+      "clips_planned": 7
+    },
+    {
+      "ch": 4,
+      "name": "THE GATHERING",
+      "card_f0": 4401,
+      "f0": 4401,
+      "f1": 5737,
+      "clips": 9,
+      "clips_planned": 9
+    },
+    {
+      "ch": 5,
+      "name": "THE MARCH",
+      "card_f0": 5737,
+      "f0": 5737,
+      "f1": 7210,
+      "clips": 10,
+      "clips_planned": 10
+    },
+    {
+      "ch": 6,
+      "name": "FIRST BLOOD",
+      "card_f0": 7210,
+      "f0": 7210,
+      "f1": 8546,
+      "clips": 9,
+      "clips_planned": 9
+    },
+    {
+      "ch": 7,
+      "name": "THE SIEGE",
+      "card_f0": 8546,
+      "f0": 8546,
+      "f1": 10159,
+      "clips": 11,
+      "clips_planned": 11
+    },
+    {
+      "ch": 8,
+      "name": "THE DARKEST HOUR",
+      "card_f0": 10159,
+      "f0": 10159,
+      "f1": 11492,
+      "clips": 9,
+      "clips_planned": 9
+    },
+    {
+      "ch": 9,
+      "name": "THE DUEL",
+      "card_f0": 11492,
+      "f0": 11492,
+      "f1": 12827,
+      "clips": 9,
+      "clips_planned": 9
+    },
+    {
+      "ch": 10,
+      "name": "DAWN",
+      "card_f0": 12827,
+      "f0": 12827,
+      "f1": 14160,
+      "clips": 9,
+      "clips_planned": 9
+    }
+  ],
+  "title_s": [
+    0.0,
+    7.0
+  ],
+  "end_s": [
+    590.0,
+    600.0
+  ],
+  "end_card_frames": 240,
+  "raw_gen_s_sum": 6035.1,
+  "raw_gen_s_max": 74.7,
+  "proc_s_sum": 4490.2,
+  "score": {
+    "duration": 600.0,
+    "peak_before": 3.611,
+    "rms_after": 0.1543,
+    "path": "/tmp/work/score.wav"
+  },
+  "assemble_s": 381.1
+}

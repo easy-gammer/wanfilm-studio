@@ -1,0 +1,19 @@
+{
+  "id": "YOUR_KAGGLE_USERNAME/wan-film-studio",
+  "title": "wan-film-studio",
+  "code_file": "wan-film-studio.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "keywords": [],
+  "dataset_sources": [],
+  "kernel_sources": [
+    "YOUR_KAGGLE_USERNAME/wan-base-model"
+  ],
+  "competition_sources": [],
+  "model_sources": [],
+  "machine_shape": "NvidiaTeslaT4"
+}

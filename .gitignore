@@ -1,0 +1,20 @@
+# credentials and local tokens
+kaggle.txt
+*token*.txt
+*.pem
+*.key
+.env
+.github_token
+# python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+# kaggle runtime / scratch dirs
+/tmp/
+/out*/
+/logs/
+*.part
+.kaggle/
+*.tmp
+*.log
