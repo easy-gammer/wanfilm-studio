@@ -1,3 +1,15 @@
+<div align="center">
+
+![Wan Film Studio](assets/wan-film-studio-banner.svg)
+
+**Turn one JSON config into a complete, music-scored AI film — no PC required.**
+
+[Quick Start](#quick-start) · [What It Does](#what-the-studio-does) · [Benchmarks](#measured-speed-2x-tesla-t4) · [Configuration](#config-example)
+
+</div>
+
+---
+
 # Wan Film Studio
 _By -_ **Easy_gammer**
 
