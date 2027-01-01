@@ -2,6 +2,19 @@
 
 ![Wan Film Studio](assets/wan-film-studio-banner.svg)
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=16&duration=2800&pause=900&color=E56B55&center=true&vCenter=true&width=650&lines=PLAN+%E2%86%92+GENERATE+%E2%86%92+EDIT+%E2%86%92+EXPORT;ONE+CONFIG.+A+COMPLETE+AI-DIRECTED+FILM.;BUILT+FOR+KAGGLE+%2B+DUAL+TESLA+T4" alt="Animated project tagline" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.13-3776AB?logo=python&logoColor=white" alt="Python 3.13" />
+  <img src="https://img.shields.io/badge/PyTorch-2.11.0%2Bcu130-EE4C2C?logo=pytorch&logoColor=white" alt="PyTorch 2.11.0 CUDA 13.0" />
+  <img src="https://img.shields.io/badge/Diffusers-0.44.0-FFD21E?logo=huggingface&logoColor=black" alt="Diffusers 0.44.0" />
+  <img src="https://img.shields.io/badge/Platform-Kaggle-20BEFF?logo=kaggle&logoColor=white" alt="Kaggle" />
+  <img src="https://img.shields.io/badge/GPU-2×_Tesla_T4-76B900?logo=nvidia&logoColor=white" alt="Two Tesla T4 GPUs" />
+  <img src="https://img.shields.io/badge/License-Not_declared-lightgrey" alt="License not declared" />
+</p>
+
 
 **Turn one JSON config into a complete, music-scored AI film — no PC required.**
 
