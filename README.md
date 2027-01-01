@@ -2,6 +2,8 @@
 
 ![Wan Film Studio](assets/wan-film-studio-banner.svg)
 
+<img src="assets/wan-film-studio-intro.svg" alt="Wan Film Studio animated intro" width="720" />
+
 **Turn one JSON config into a complete, music-scored AI film — no PC required.**
 
 [Quick Start](#quick-start) · [What It Does](#what-the-studio-does) · [Benchmarks](#measured-speed-2x-tesla-t4) · [Configuration](#config-example)
