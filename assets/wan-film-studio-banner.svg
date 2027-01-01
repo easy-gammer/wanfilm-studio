@@ -1,2 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="560" viewBox="0 0 1600 560">
-<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#07111f"/><stop offset=".55" stop-color="#111735"/><stop offset="1" stop-color="#261044"/></linearGradient><linearGradient id="n" x2="1" y2="1"><stop stop-color="#48f0ff"/><stop offset=".52" stop-color="#7890ff"/><stop offset="1" stop-color="#d378ff"/></linearGradient><radialGradient id="h"><stop stop-color="#29dfff" stop-opacity=".38"/><stop offset="1" stop-color="#29dfff" stop-opacity="0"/></radialGradient><filter id="b"><feGaussianBlur stdDeviation="32"/></filter></defs><rect width="1600" height="560" rx="30" fill="url(#bg)"/><circle cx="1280" cy="280" r="360" fill="url(#h)" filter="url(#b)"/><g fill="none" stroke="url(#n)" opacity=".3"><path d="M0 460C360 210 540 190 820 360s480 150 780-20" stroke-width="2"/><circle cx="1280" cy="280" r="198" stroke-width="2"/><circle cx="1280" cy="280" r="228" stroke-width="3" stroke-dasharray="8 18"/></g><g transform="translate(1110 115)" stroke="url(#n)" stroke-width="8" fill="none"><rect x="50" y="65" width="270" height="220" rx="34" fill="#0a1930"/><path d="M102 65V20h166v45" stroke="#b47dff"/><rect x="90" y="112" width="74" height="58" rx="18" fill="#14304a"/><rect x="206" y="112" width="74" height="58" rx="18" fill="#14304a"/><circle cx="127" cy="141" r="13" fill="#48efff" stroke="none"/><circle cx="243" cy="141" r="13" fill="#48efff" stroke="none"/><path d="M140 218q44 35 88 0" stroke="#d378ff"/><circle cx="18" cy="285" r="34"/><circle cx="352" cy="285" r="34"/></g><g font-family="Arial,Helvetica,sans-serif" fill="#effaff"><text x="105" y="178" font-size="25" font-weight="700" letter-spacing="8" fill="#55eaff">A JSON-TO-FILM STUDIO</text><text x="100" y="286" font-size="86" font-weight="800">WAN FILM STUDIO</text><text x="106" y="350" font-size="30" fill="#c1cdec">Direct a complete AI film from one config.</text><text x="107" y="422" font-size="19" fill="#91a9d6" letter-spacing="3">WAN 2.1 · KAGGLE GPU PIPELINE · RESUMABLE RENDERING</text></g><path d="M106 466h680" stroke="url(#n)" stroke-width="4" stroke-linecap="round"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="560" viewBox="0 0 1600 560" role="img" aria-labelledby="title desc">
+<title id="title">Wan Film Studio</title>
+<desc id="desc">A cinematic, editorial-style title card for a config-driven AI film production studio.</desc>
+<defs>
+  <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#17191d"/><stop offset=".58" stop-color="#101216"/><stop offset="1" stop-color="#202126"/></linearGradient>
+  <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f3eee5"/><stop offset=".5" stop-color="#b8b5ae"/><stop offset="1" stop-color="#777b80"/></linearGradient>
+  <linearGradient id="red" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#f05a43"/><stop offset="1" stop-color="#b92f29"/></linearGradient>
+  <radialGradient id="lens"><stop offset="0" stop-color="#303943"/><stop offset=".42" stop-color="#171c22"/><stop offset=".8" stop-color="#0b0e12"/><stop offset="1" stop-color="#3c4148"/></radialGradient>
+  <pattern id="grain" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".55" fill="#fff" opacity=".12"/></pattern>
+  <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="20"/></filter>
+</defs>
+<rect width="1600" height="560" rx="22" fill="url(#paper)"/>
+<rect width="1600" height="560" rx="22" fill="url(#grain)" opacity=".24"/>
+<path d="M0 0h1600v8H0z" fill="url(#red)"/>
+<path d="M0 552h1600v8H0z" fill="#41454b" opacity=".65"/>
+<g opacity=".22" stroke="#aeb3bb" fill="none"><path d="M70 48h1460M70 512h1460"/><path d="M70 48v18M1530 48v18M70 512v-18M1530 512v-18"/></g>
+<g transform="translate(1090 65)">
+  <ellipse cx="240" cy="220" rx="245" ry="205" fill="#000" opacity=".55" filter="url(#shadow)"/>
+  <circle cx="240" cy="220" r="194" fill="none" stroke="#59616b" stroke-width="1.5" opacity=".55"/>
+  <circle cx="240" cy="220" r="174" fill="url(#lens)" stroke="#747b83" stroke-width="2"/>
+  <circle cx="240" cy="220" r="139" fill="none" stroke="#aeb3b9" stroke-width="2" opacity=".55"/>
+  <circle cx="240" cy="220" r="116" fill="#0b0e12" stroke="#e1ddd5" stroke-width="1.5" opacity=".96"/>
+  <circle cx="240" cy="220" r="87" fill="none" stroke="#f05a43" stroke-width="8" stroke-dasharray="118 430" transform="rotate(-42 240 220)"/>
+  <circle cx="240" cy="220" r="62" fill="#171d24" stroke="#777f88" stroke-width="2"/>
+  <circle cx="240" cy="220" r="33" fill="#080a0d" stroke="#9aa0a6" stroke-width="2"/>
+  <circle cx="240" cy="220" r="12" fill="#f05a43"/>
+  <path d="M240 5v31M240 404v31M25 220h31M424 220h31" stroke="#c5c8ca" stroke-width="2" opacity=".5"/>
+  <path d="M100 80l23 23M357 337l23 23M380 80l-23 23M123 337l-23 23" stroke="#f05a43" stroke-width="5" opacity=".85"/>
+  <g fill="#c6cbd0" opacity=".7"><circle cx="240" cy="27" r="3"/><circle cx="240" cy="413" r="3"/><circle cx="47" cy="220" r="3"/><circle cx="433" cy="220" r="3"/></g>
+  <text x="240" y="480" fill="#858c95" font-family="Arial,sans-serif" font-size="12" letter-spacing="4" text-anchor="middle">FRAME / FOCUS / MOTION</text>
+</g>
+<g font-family="Arial,Helvetica,sans-serif">
+  <text x="104" y="116" fill="#f05a43" font-size="17" font-weight="700" letter-spacing="6">AN AI FILM PRODUCTION PIPELINE</text>
+  <text x="98" y="235" fill="#f0ede6" font-size="91" font-weight="800" letter-spacing="-3">WAN FILM</text>
+  <text x="98" y="328" fill="#f0ede6" font-size="91" font-weight="800" letter-spacing="-3">STUDIO<tspan fill="#f05a43">.</tspan></text>
+  <path d="M104 365h590" stroke="url(#red)" stroke-width="4"/>
+  <text x="104" y="418" fill="#c4c4c0" font-size="27" font-weight="400">One config. A complete AI-directed film.</text>
+  <text x="105" y="470" fill="#858b92" font-size="15" letter-spacing="3">WAN 2.1  /  KAGGLE GPU  /  RESUMABLE RENDERING</text>
+</g>
+<g fill="#8a9098" font-family="Arial,sans-serif" font-size="11" letter-spacing="2"><text x="70" y="34">WFS — 001</text><text x="1530" y="34" text-anchor="end">INDEPENDENT FILM SYSTEMS</text></g>
+</svg>
