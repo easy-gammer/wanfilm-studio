@@ -12,9 +12,15 @@
   <img src="https://img.shields.io/badge/Diffusers-0.44.0-FFD21E?logo=huggingface&logoColor=black" alt="Diffusers 0.44.0" />
   <img src="https://img.shields.io/badge/Platform-Kaggle-20BEFF?logo=kaggle&logoColor=white" alt="Kaggle" />
   <img src="https://img.shields.io/badge/GPU-2×_Tesla_T4-76B900?logo=nvidia&logoColor=white" alt="Two Tesla T4 GPUs" />
-  <img src="https://img.shields.io/badge/License-Not_declared-lightgrey" alt="License not declared" />
+  <img src="https://img.shields.io/github/license/easy-gammer/wanfilm-studio?style=for-the-badge&label=License" alt="MIT License" />
+  <img src="https://img.shields.io/github/stars/easy-gammer/wanfilm-studio?style=for-the-badge&logo=github" alt="GitHub stars" />
+  <img src="https://img.shields.io/github/forks/easy-gammer/wanfilm-studio?style=for-the-badge&logo=github" alt="GitHub forks" />
+  <img src="https://img.shields.io/github/last-commit/easy-gammer/wanfilm-studio?style=for-the-badge" alt="Last commit" />
 </p>
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=14&duration=2200&pause=700&color=E56B55&center=true&vCenter=true&width=720&lines=RESUMABLE+BY+DESIGN;TWO+GPUS.+ONE+FILM.;FROM+JSON+TO+FINAL+CUT." alt="Animated studio capabilities" />
+</p>
 
 **Turn one JSON config into a complete, music-scored AI film — no PC required.**
 
@@ -38,6 +44,21 @@ tutorials, reference configurations (including a 10-minute film), and sample out
 | Demo film, 64 s, 2 chapters x 4 shots, generated end-to-end in 13.3 min | [`samples/the_last_ember.mp4`](samples/the_last_ember.mp4) |
 | Demo poster / 16-still contact sheet | [`samples/poster.png`](samples/poster.png), [`samples/contact_sheet.jpg`](samples/contact_sheet.jpg) |
 | Demo + 10-minute film run summaries | [`samples/*.json`](samples/) |
+
+## Project facts
+
+| Detail | Value |
+|---|---|
+| License | [MIT](LICENSE) |
+| Python | **3.13** (Kaggle runtime documented in the setup guide) |
+| GPU target | 2 × NVIDIA Tesla T4 |
+| Video model | Wan 2.1 T2V 1.3B Distill |
+| PyTorch | 2.11.0 + CUDA 13.0 (Kaggle environment) |
+| Diffusers | 0.44.0 (Kaggle environment) |
+| Runtime | Kaggle Notebooks |
+| Main interface | JSON configuration + Python API |
+
+> The notebook installs its ML dependencies at runtime rather than using a pinned `requirements.txt`; the versions above describe the tested Kaggle environment, not a local install lockfile.
 
 ## Quick start
 
@@ -239,6 +260,10 @@ as output. Assemble in the same version that generated the clips.
 - [x] Resumable outputs, draft mode, soundtrack fallback, missing-clip handling
 - [ ] Publish this repo publicly after verification
 - [ ] Add a second tutorial film config and more prompt examples
+
+## License
+
+This project is licensed under the **MIT License**. See [`LICENSE`](LICENSE) for the full text.
 
 ## Credits and licenses
 
