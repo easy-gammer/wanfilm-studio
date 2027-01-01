@@ -1,7 +1,7 @@
 # Wan Film Studio
 _By -_ **Easy_gammer**
 
-> Turn a single JSON file into a finished, music-scored AI film on **Kaggle** (2x Tesla T4),
+Turn a single JSON file into a finished, music-scored AI film on **Kaggle** (2x Tesla T4),
 powered by **Wan 2.1 T2V 1.3B Distill** (4-step flow matching, fp16) __No PC required__!
 
 This repo contains the reusable studio package, ready-to-push Kaggle notebooks, full
